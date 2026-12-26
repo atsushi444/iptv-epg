@@ -1,0 +1,155 @@
+#EXTM3U
+#EXTINF:-1 group-title="📺央视频道",CCTV-1
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-1
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236222/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-1
+http://183.129.255.66:8480/hls/1/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+https://play.kankanlive.com/live/1698234898628961.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-2
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236393/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-3
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-3
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236244/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-3
+http://120.40.39.246:352/newlive/live/hls/3/live.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-4
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-4
+http://104.152.209.49:8181/720p/cctv4.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5
+http://183.129.255.66:8480/hls/5/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5+
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236306/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-5+
+http://116.237.170.51:7788/641886773
+#EXTINF:-1 group-title="📺央视频道",CCTV-5+
+http://118.193.115.2:9901/tsfile/live/0141_1.m3u8?key=txiptv
+#EXTINF:-1 group-title="📺央视频道",CCTV-6
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-7
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-7
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236219/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-8
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-8
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236211/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-8
+http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央视频道",CCTV-9
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-9
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236246/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-10
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-10
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236238/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-11
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-11
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236216/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-11
+http://113.25.252.226:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央视频道",CCTV-12
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-12
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236203/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-12
+http://183.129.255.66:8480/hls/13/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-13
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-13
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236169/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-13
+http://183.129.255.66:8480/hls/14/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-14
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-14
+http://124.90.45.52:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央视频道",CCTV-15
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-15
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236165/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-15
+http://183.129.255.66:8480/hls/16/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-16
+http://txycdn2.video.qq.com/1370437803.m3u8?time=1798281803&cdn=txycdn&sdtfrom=v401010931632&platform=4010603&butype=31&HLSP2P=1&vkey=nvkey_AQQgIPodIwRs3A4d2X5LMWiZXuBcAyS_vZfq0XZrafnnEzvTEFvbcxM97UBr24BotCUUpsUBcCIVvfauYCEAKdlbui34bdcYOqqEsO9M4AvLBQi71WvY59WvahAqDsXAsohyHg5KU2QDppOTwE9EJjWF2cOPTT33ALTCZkgYgEeoM5oyNBtNx23aQGr5J-jWPryUdwEISYfF_y52IDacZaGW1xUW0dpTocRg9pLK92efPkf_lgB00Jn9ejYc5Z1Yd6N-wNDj64Pm_5urRew-yWEAVzZFhxtGqXsTqxgAzc7R5GxX1zZ6n05QRB-svLyz0lX73bc2Vw-jPmdWoghH1FPGA645DC60PaJR1Hu41R9iq7k0UNM9DoXrLXhLG58ItuCBG1FV5jCPlMlaEmSLJZ722pkJF-QN-b9DJhFDaFaXfUaIXt7a5nWIqYAhvHXi7F8WtgqjpWhr9FtbeqvsHa-Ahjgy0w1SoJ9b8ki1mGpNzDNIiajAh7tXe0ICh9m_R-g2M6NUElaCNLSjsZJdADsFjFin284VK-uk9oLv5ZWP28EVlwRy&drmtype=0
+#EXTINF:-1 group-title="📺央视频道",CCTV-16
+http://vpn.famcloud.top:9878/rtp/239.3.1.184:8001
+#EXTINF:-1 group-title="📺央视频道",CCTV-16
+http://home.amucn.net:8800/rtp/239.49.8.31:8000
+#EXTINF:-1 group-title="📺央视频道",CCTV-17
+https://play.kankanlive.com/live/1698423272597921.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-17
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-17
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236200/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CETV-2
+http://61.138.99.166:10080/hls/18/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CETV-4
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235543/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 group-title="📺央视频道",CETV-4
+http://61.138.99.166:10080/hls/19/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN
+http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN法语
+http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN法语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236288/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN俄语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236228/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN西语
+https://0472.org/hls/cgtnx.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN西语
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236235/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN阿语
+https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN阿语
+https://0472.org/hls/cgtna.m3u8
+#EXTINF:-1 group-title="📺央视频道",CGTN阿语
+https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
+#EXTINF:-1 group-title="📺央视频道",风云足球
+http://117.8.142.119:8834/rtp/225.1.2.168:5002
+#EXTINF:-1 group-title="📺央视频道",风云足球
+http://117.8.143.247:8834/rtp/225.1.2.168:5002
+#EXTINF:-1 group-title="📺央视频道",风云足球
+http://124.112.188.31:4022/rtp/238.1.79.57:4592
+#EXTINF:-1 group-title="📺央视频道",央视台球
+http://202.99.136.208:8188/rtp/239.253.93.231:6409
+#EXTINF:-1 group-title="📺央视频道",央视台球
+http://117.9.45.217:4022/rtp/225.1.2.170:5002
+#EXTINF:-1 group-title="📺央视频道",央视台球
+http://117.8.143.247:8834/rtp/225.1.2.170:5002
+#EXTINF:-1 group-title="📺央视频道",世界地理
+http://111.61.236.247:9081/hls/62/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",女性时尚
+http://111.61.236.247:9081/hls/59/index.m3u8
+#EXTINF:-1 group-title="📺央视频道",CHC家庭影院
+http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8
+#EXTINF:-1 group-title="📺央视频道",CHC动作电影
+https://lihi3.cc/EoBbm
+#EXTINF:-1 group-title="📺央视频道",CHC动作电影
+http://120.198.86.186:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="📺央视频道",CHC动作电影
+http://120.238.94.82:9901/tsfile/live/1052_1.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-4K
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229373/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 group-title="📺央视频道",CCTV-4K
+http://106.59.3.189:55555/rtp/239.200.200.202:8784
+#EXTINF:-1 group-title="📺央视频道",CCTV-4K
+http://104.152.209.49:8181/720p/cctv4k.m3u8
+#EXTINF:-1 group-title="📺央视频道",CCTV-8K
+http://104.152.209.49:8181/720p/cctv8k.m3u8
+#EXTINF:-1 group-title="📺央视频道",国学频道
+http://110.42.52.180:6688/live/live.php?token=SB7GrY6k8n&id=gxpd&zy.m3u8
+#EXTINF:-1 group-title="📺央视频道",移动戏曲
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229434/1/index.m3u8?fmt=ts2hls
+#EXTINF:-1 group-title="📺央视频道",四海钓鱼
+http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221228662/1/index.m3u8?fmt=ts2hls
